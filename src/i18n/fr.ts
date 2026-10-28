@@ -104,6 +104,14 @@ const fr: Translations = {
     photos: (count: number) => `${count} photo${count !== 1 ? "s" : ""}`,
     backToList: "← Retour à la galerie",
   },
+  commitFlowchart: {
+    title: "Quel type de commit utiliser ?",
+    subtitle: "Un guide de décision pour les Conventional Commits",
+    copy: "Copier l'image",
+    copied: "Copié\u00a0!",
+    copyFailed: "Échec de la copie",
+    download: "Télécharger l'image",
+  },
   seo: {
     siteName: "Théo Gianella",
     description:

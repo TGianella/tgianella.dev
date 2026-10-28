@@ -19,6 +19,12 @@ pnpm build:wasm   # local-only: rebuild vendor/gol-wasm/gol.{js,wasm} from
                   # wasm-pack. Not part of `pnpm build` — artifacts are
                   # committed to the repo so CI doesn't need Rust. Run
                   # after touching the crate.
+pnpm build:diagrams # local-only: turn the Pencil exports in
+                  # src/assets/diagrams/*.<wide|narrow>.<lang>.json into
+                  # SVG inlined by the page. See
+                  # scripts/pencil-export-diagram.js for the export step
+                  # and the PNGs in public/downloads/.
+                  # Outputs are committed. Run after re-exporting a design.
 ```
 
 Tests use Node's built-in test runner (`node:test`) and live next to the code

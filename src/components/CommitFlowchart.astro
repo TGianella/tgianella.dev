@@ -1,0 +1,404 @@
+---
+// Conventional Commits decision flowchart. The wide and narrow layouts are
+// two Pencil frames, turned into SVG by `pnpm build:diagrams` (see
+// scripts/pencil-export-diagram.js). The SVGs are inlined so their colors can
+// follow the site theme: elements carry semantic classes (question,
+// result feat, yes…) and the styles below override the light colors baked
+// into the files.
+import Icon from "./Icon.astro";
+import { useTranslations, type Locale } from "../i18n/utils";
+import wideEn from "../assets/diagrams/commit-flowchart.wide.en.svg?raw";
+import wideFr from "../assets/diagrams/commit-flowchart.wide.fr.svg?raw";
+import narrowEn from "../assets/diagrams/commit-flowchart.narrow.en.svg?raw";
+import narrowFr from "../assets/diagrams/commit-flowchart.narrow.fr.svg?raw";
+
+interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang).commitFlowchart;
+
+/** Scale with the column, never beyond the natural width of the SVG. */
+function responsive(svg: string) {
+  const width = svg.match(/viewBox="[\d.-]+ [\d.-]+ ([\d.]+) /)?.[1];
+  return {
+    width: `${width}px`,
+    html: svg.replace(/^<svg([^>]*?) width="[^"]*" height="[^"]*"/, "<svg$1"),
+  };
+}
+
+const wide = responsive({ en: wideEn, fr: wideFr }[lang]);
+const narrow = responsive({ en: narrowEn, fr: narrowFr }[lang]);
+---
+
+<figure class="commit-flowchart" style={`--cf-wide-width: ${wide.width}`}>
+  <figcaption class="commit-flowchart__header">
+    <span class="commit-flowchart__heading">
+      <span class="commit-flowchart__title">{t.title}</span>
+      <span class="commit-flowchart__subtitle">{t.subtitle}</span>
+    </span>
+    <span class="commit-flowchart__actions">
+      <!-- Shown by the script below when the browser can copy images -->
+      <button
+        type="button"
+        class="commit-flowchart__action"
+        title={t.copy}
+        data-copy-image={`/downloads/commit-flowchart-${lang}.png`}
+        data-label-copied={t.copied}
+        data-label-failed={t.copyFailed}
+        hidden
+      >
+        <span class="commit-flowchart__icon commit-flowchart__icon--idle">
+          <Icon name="copy" />
+        </span>
+        <span class="commit-flowchart__icon commit-flowchart__icon--done">
+          <Icon name="check" />
+        </span>
+        <span class="commit-flowchart__label visually-hidden" aria-live="polite"
+          >{t.copy}</span
+        >
+      </button>
+      <a
+        class="commit-flowchart__action"
+        href={`/downloads/commit-flowchart-${lang}.png`}
+        title={t.download}
+        download
+      >
+        <Icon name="download" />
+        <span class="visually-hidden">{t.download}</span>
+      </a>
+    </span>
+  </figcaption>
+  <div
+    class="commit-flowchart__diagram commit-flowchart__diagram--wide"
+    role="img"
+    aria-label={t.title}
+    set:html={wide.html}
+  />
+  <div
+    class="commit-flowchart__diagram commit-flowchart__diagram--narrow"
+    role="img"
+    aria-label={t.title}
+    style={`--cf-width: ${narrow.width}`}
+    set:html={narrow.html}
+  />
+</figure>
+
+<style>
+  .commit-flowchart {
+    --cf-line: color-mix(in oklch, var(--text-2) 40%, var(--surface-1));
+    --cf-card: light-dark(white, var(--surface-2));
+    --cf-card-border: color-mix(in oklch, var(--border) 45%, var(--cf-card));
+    --cf-pad: var(--size-3);
+
+    /* Open Props normalize makes figures a centered grid */
+    display: block;
+
+    /* A self-contained document: header, then the chart on its own canvas */
+    padding: var(--cf-pad);
+    border: var(--border-size-1) solid var(--cf-card-border);
+    border-radius: var(--radius-3);
+    background: light-dark(
+      color-mix(in oklch, var(--surface-1) 50%, white),
+      color-mix(in oklch, var(--surface-1) 50%, var(--surface-2))
+    );
+    margin-inline: 0;
+    max-inline-size: none;
+    place-items: normal;
+
+    /* Tints derived from --cf-hue. Declared on the elements that carry the
+       hue: a custom property resolves its var() where it is declared. */
+    & :global(:is(.tag, .result, .area, .yes, .no)) {
+      --cf-tint: light-dark(
+        color-mix(in oklch, var(--cf-hue) 12%, white),
+        color-mix(in oklch, var(--cf-hue) 28%, var(--surface-1))
+      );
+      --cf-tint-text: light-dark(
+        color-mix(in oklch, var(--cf-hue) 75%, black),
+        color-mix(in oklch, var(--cf-hue) 45%, white)
+      );
+    }
+
+    /* Semantic hues */
+    & :global(:is(.yes, .feat, .area-source)) {
+      --cf-hue: var(--green-7);
+    }
+
+    & :global(:is(.no, .fix)) {
+      --cf-hue: var(--red-7);
+    }
+
+    & :global(.area-product) {
+      --cf-hue: var(--indigo-6);
+    }
+
+    & :global(.style) {
+      --cf-hue: var(--pink-7);
+    }
+
+    & :global(.perf) {
+      --cf-hue: var(--orange-7);
+    }
+
+    & :global(.refactor) {
+      --cf-hue: var(--indigo-7);
+    }
+
+    & :global(.test) {
+      --cf-hue: var(--teal-7);
+    }
+
+    & :global(.docs) {
+      --cf-hue: var(--violet-7);
+    }
+
+    & :global(.build) {
+      --cf-hue: var(--choco-7);
+    }
+
+    & :global(.ci) {
+      --cf-hue: var(--blue-7);
+    }
+
+    & :global(.chore) {
+      --cf-hue: var(--gray-7);
+    }
+  }
+
+  /* Classes sit on each SVG element */
+  .commit-flowchart__diagram {
+    & :global(svg) {
+      display: block;
+      block-size: auto;
+      inline-size: 100%;
+    }
+
+    & :global(text) {
+      font-family: var(--font-sans);
+    }
+
+    & :global(:is(.line, .arrow)) {
+      fill: var(--cf-line);
+    }
+
+    & :global(rect.start) {
+      fill: var(--text-1);
+    }
+
+    & :global(text.start) {
+      fill: var(--surface-1);
+    }
+
+    & :global(rect.question) {
+      fill: var(--cf-card);
+      stroke: var(--cf-card-border);
+    }
+
+    & :global(text.question) {
+      fill: var(--text-1);
+    }
+
+    & :global(rect:is(.tag, .result)) {
+      fill: var(--cf-tint);
+    }
+
+    & :global(rect.result) {
+      stroke: color-mix(in oklch, var(--cf-hue) 35%, transparent);
+    }
+
+    & :global(text:is(.tag, .result, .area)) {
+      fill: var(--cf-tint-text);
+    }
+
+    & :global(text.result) {
+      font-family: var(--font-mono);
+    }
+
+    & :global(rect.area) {
+      fill: color-mix(in oklch, var(--cf-hue) 7%, transparent);
+      stroke: color-mix(in oklch, var(--cf-hue) 45%, transparent);
+    }
+  }
+
+  .commit-flowchart__diagram--wide {
+    display: none;
+  }
+
+  .commit-flowchart__diagram--narrow {
+    margin-inline: auto;
+    max-inline-size: var(--cf-width);
+  }
+
+  /* The wide layout needs room: it replaces the narrow one on wide columns
+     and may then span the whole article, like large images do. */
+  @container (width >= 50rem) {
+    .commit-flowchart {
+      --cf-pad: var(--size-5);
+
+      inline-size: min(
+        100cqi,
+        calc(var(--cf-wide-width) + 2 * var(--cf-pad) + 2px)
+      );
+    }
+
+    .commit-flowchart__title {
+      font-size: var(--font-size-4);
+    }
+
+    .commit-flowchart__diagram--wide {
+      display: block;
+    }
+
+    .commit-flowchart__diagram--narrow {
+      display: none;
+    }
+  }
+
+  .commit-flowchart__header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--size-3) var(--size-5);
+    margin-block-end: var(--size-5);
+
+    /* Open Props normalize caps figcaption at a reading width */
+    max-inline-size: none;
+  }
+
+  .commit-flowchart__heading {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-1);
+  }
+
+  .commit-flowchart__title {
+    color: var(--text-1);
+    font-family: var(--font-sans);
+    font-size: var(--font-size-3);
+    font-weight: var(--font-weight-7);
+    line-height: 1.2;
+  }
+
+  .commit-flowchart__subtitle {
+    color: var(--text-2);
+    font-size: var(--font-size-1);
+  }
+
+  .commit-flowchart__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--size-2);
+  }
+
+  /* Round icon buttons; their labels are visually hidden */
+  .commit-flowchart__action {
+    position: relative;
+    display: inline-flex;
+    flex: none;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    padding: var(--size-2);
+    border: var(--border-size-1) solid var(--cf-card-border);
+    border-radius: var(--radius-round);
+    background: var(--cf-card);
+    color: var(--text-1);
+    cursor: pointer;
+    font: inherit;
+    font-size: var(--font-size-3);
+    line-height: 1;
+
+    &[hidden] {
+      display: none;
+    }
+
+    &[data-state="copied"] {
+      border-color: var(--green-7);
+      color: light-dark(var(--green-9), var(--green-4));
+    }
+
+    &[data-state="failed"] {
+      border-color: var(--red-7);
+      color: light-dark(var(--red-9), var(--red-4));
+    }
+
+    transition:
+      border-color var(--duration-quick-2),
+      color var(--duration-quick-2);
+
+    @media (hover: hover) {
+      &:hover {
+        border-color: var(--color-brand);
+        color: var(--color-brand);
+      }
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--color-brand);
+      outline-offset: 2px;
+    }
+  }
+
+  /* Copy button icon: a check replaces the copy icon once copied */
+  .commit-flowchart__icon {
+    display: contents;
+  }
+
+  .commit-flowchart__icon--done,
+  [data-state="copied"] > .commit-flowchart__icon--idle {
+    display: none;
+  }
+
+  [data-state="copied"] > .commit-flowchart__icon--done {
+    display: contents;
+  }
+</style>
+
+<script>
+  // Copy the PNG export to the clipboard: it's the format most apps (chat,
+  // docs, slides) accept when pasting an image.
+  const FEEDBACK_MS = 2000;
+
+  document.addEventListener("astro:page-load", () => {
+    if (!("ClipboardItem" in window) || !navigator.clipboard?.write) return;
+
+    document
+      .querySelectorAll<HTMLButtonElement>("[data-copy-image]")
+      .forEach((button) => {
+        const label = button.querySelector(".commit-flowchart__label");
+        if (!label) return;
+        const idleLabel = label.textContent;
+        let timer: number | undefined;
+        button.hidden = false;
+
+        const showState = (state: "copied" | "failed") => {
+          button.dataset.state = state;
+          label.textContent =
+            state === "copied"
+              ? button.dataset.labelCopied!
+              : button.dataset.labelFailed!;
+          clearTimeout(timer);
+          timer = window.setTimeout(() => {
+            delete button.dataset.state;
+            label.textContent = idleLabel;
+          }, FEEDBACK_MS);
+        };
+
+        button.addEventListener("click", () => {
+          // The promise goes straight into ClipboardItem so Safari keeps the
+          // click as the user gesture while the PNG is being fetched.
+          const item = new ClipboardItem({
+            "image/png": fetch(button.dataset.copyImage!).then((response) =>
+              response.blob(),
+            ),
+          });
+          navigator.clipboard
+            .write([item])
+            .then(() => showState("copied"))
+            .catch(() => showState("failed"));
+        });
+      });
+  });
+</script>

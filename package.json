@@ -9,6 +9,7 @@
     "prepare": "simple-git-hooks",
     "dev": "astro dev",
     "build:wasm": "node scripts/build-wasm.mjs",
+    "build:diagrams": "node scripts/build-diagrams.mjs",
     "build": "astro build",
     "preview": "astro preview",
     "serve": "astro build && astro preview",

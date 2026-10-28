@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="22 154 1004 1269.5">
+<rect class="area area-source" x="24" y="222" width="1000" height="526.8" rx="24" fill="#4F8F6F12" stroke="#4F8F6F80" stroke-width="1"/>
+<text class="area area-source" x="888" y="730.8" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#2F6B4D"><tspan font-weight="600">CHANGEMENT DU CODE SOURCE</tspan></text>
+<rect class="area area-product" x="48" y="246" width="921" height="186.8" rx="20" fill="#6E7FB012" stroke="#6E7FB080" stroke-width="1"/>
+<text class="area area-product" x="796" y="414.8" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#4A5A8A"><tspan font-weight="600">CHANGEMENT PRODUIT / COMPORTEMENT</tspan></text>
+<rect class="start" x="141" y="156" width="202" height="42" rx="21" fill="#2B2A27"/>
+<text class="start" x="242" y="177" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#FFFFFF"><tspan font-weight="600">Du code a été modifié</tspan></text>
+<rect class="line" x="241" y="198" width="2" height="72" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="241" y="270" width="2" height="18.5" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l10 0-5 8z" transform="translate(237 288.5)" fill="#BDB7AC"/>
+<rect class="question" x="72" y="296.5" width="340" height="70" rx="12" fill="#FFFFFF" stroke="#E3DED5" stroke-width="1"/>
+<text class="question" x="242" y="321" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">Le changement est-il perceptible</tspan></text>
+<text class="question" x="242" y="342" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">par les utilisateurs finaux ?</tspan></text>
+<rect class="line" x="241" y="366.5" width="2" height="26.5" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="412" y="330.5" width="28" height="2" rx="0" fill="#BDB7AC"/>
+<rect class="tag yes" x="440" y="322" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="459" y="331.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
+<rect class="line" x="478" y="330.5" width="28" height="2" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l8 5-8 5z" transform="translate(506 326.5)" fill="#BDB7AC"/>
+<rect class="question" x="514" y="286" width="260" height="91" rx="12" fill="#FFFFFF" stroke="#E3DED5" stroke-width="1"/>
+<text class="question" x="644" y="310.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">Le changement de code</tspan></text>
+<text class="question" x="644" y="331.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">reflète-t-il un changement</tspan></text>
+<text class="question" x="644" y="352.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">de spécification ?</tspan></text>
+<rect class="line" x="774" y="330.5" width="20" height="2" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="794" y="299.5" width="2" height="64" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="796" y="299.5" width="14" height="2" rx="0" fill="#BDB7AC"/>
+<rect class="tag yes" x="810" y="291" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="829" y="300.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
+<rect class="line" x="848" y="299.5" width="14" height="2" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l8 5-8 5z" transform="translate(862 295.5)" fill="#BDB7AC"/>
+<rect class="result feat" x="870" y="282.5" width="73" height="36" rx="18" fill="#DCF2E3" stroke="#13693A33" stroke-width="1"/>
+<text class="result feat" x="906.5" y="300.5" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#13693A"><tspan font-weight="600">feat</tspan></text>
+<rect class="line" x="796" y="361.5" width="14" height="2" rx="0" fill="#BDB7AC"/>
+<rect class="tag no" x="810" y="353" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="830.5" y="362.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="line" x="851" y="361.5" width="14" height="2" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l8 5-8 5z" transform="translate(865 357.5)" fill="#BDB7AC"/>
+<rect class="result fix" x="873" y="344.5" width="64" height="36" rx="18" fill="#FBE0DC" stroke="#B4231833" stroke-width="1"/>
+<text class="result fix" x="905" y="362.5" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#B42318"><tspan font-weight="600">fix</tspan></text>
+<rect class="line" x="241" y="393" width="2" height="8" rx="0" fill="#BDB7AC"/>
+<rect class="tag no" x="221.5" y="401" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="242" y="410.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="line" x="241" y="420" width="2" height="25.5" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="241" y="445.5" width="2" height="1" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l10 0-5 8z" transform="translate(237 446.5)" fill="#BDB7AC"/>
+<rect class="question" x="72" y="454.5" width="340" height="70" rx="12" fill="#FFFFFF" stroke="#E3DED5" stroke-width="1"/>
+<text class="question" x="242" y="479" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">Les changements concernent-ils</tspan></text>
+<text class="question" x="242" y="500" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="700">uniquement</tspan><tspan font-weight="500"> le style ?</tspan></text>
+<rect class="line" x="241" y="524.5" width="2" height="9" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="412" y="488.5" width="28" height="2" rx="0" fill="#BDB7AC"/>
+<rect class="tag yes" x="440" y="480" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="459" y="489.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
+<rect class="line" x="478" y="488.5" width="28" height="2" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l8 5-8 5z" transform="translate(506 484.5)" fill="#BDB7AC"/>
+<rect class="result style" x="514" y="471.5" width="82" height="36" rx="18" fill="#FBE3EE" stroke="#A3245F33" stroke-width="1"/>
+<text class="result style" x="555" y="489.5" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#A3245F"><tspan font-weight="600">style</tspan></text>
+<rect class="line" x="241" y="533.5" width="2" height="25.5" rx="0" fill="#BDB7AC"/>
+<rect class="tag no" x="221.5" y="559" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="242" y="568.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="line" x="241" y="578" width="2" height="8" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="241" y="586" width="2" height="18.5" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l10 0-5 8z" transform="translate(237 604.5)" fill="#BDB7AC"/>
+<rect class="question" x="72" y="612.5" width="340" height="70" rx="12" fill="#FFFFFF" stroke="#E3DED5" stroke-width="1"/>
+<text class="question" x="242" y="637" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">Y a-t-il</tspan><tspan font-weight="700"> le moindre</tspan></text>
+<text class="question" x="242" y="658" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">changement de code source ?</tspan></text>
+<rect class="line" x="241" y="682.5" width="2" height="26.5" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="412" y="646.5" width="28" height="2" rx="0" fill="#BDB7AC"/>
+<rect class="tag yes" x="440" y="638" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="459" y="647.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
+<rect class="line" x="478" y="646.5" width="28" height="2" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l8 5-8 5z" transform="translate(506 642.5)" fill="#BDB7AC"/>
+<rect class="question" x="514" y="602" width="260" height="91" rx="12" fill="#FFFFFF" stroke="#E3DED5" stroke-width="1"/>
+<text class="question" x="644" y="626.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">Les changements</tspan></text>
+<text class="question" x="644" y="647.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">concernent-ils</tspan><tspan font-weight="700"> uniquement</tspan></text>
+<text class="question" x="644" y="668.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">les performances ?</tspan></text>
+<rect class="line" x="774" y="646.5" width="20" height="2" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="794" y="615.5" width="2" height="64" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="796" y="615.5" width="14" height="2" rx="0" fill="#BDB7AC"/>
+<rect class="tag yes" x="810" y="607" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="829" y="616.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
+<rect class="line" x="848" y="615.5" width="14" height="2" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l8 5-8 5z" transform="translate(862 611.5)" fill="#BDB7AC"/>
+<rect class="result perf" x="870" y="598.5" width="73" height="36" rx="18" fill="#FFEFD3" stroke="#9A580033" stroke-width="1"/>
+<text class="result perf" x="906.5" y="616.5" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#9A5800"><tspan font-weight="600">perf</tspan></text>
+<rect class="line" x="796" y="677.5" width="14" height="2" rx="0" fill="#BDB7AC"/>
+<rect class="tag no" x="810" y="669" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="830.5" y="678.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="line" x="851" y="677.5" width="14" height="2" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l8 5-8 5z" transform="translate(865 673.5)" fill="#BDB7AC"/>
+<rect class="result refactor" x="873" y="660.5" width="109" height="36" rx="18" fill="#E4E7FB" stroke="#3A47A533" stroke-width="1"/>
+<text class="result refactor" x="927.5" y="678.5" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#3A47A5"><tspan font-weight="600">refactor</tspan></text>
+<rect class="line" x="241" y="709" width="2" height="8" rx="0" fill="#BDB7AC"/>
+<rect class="tag no" x="221.5" y="717" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="242" y="726.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="line" x="241" y="736" width="2" height="25.5" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="241" y="761.5" width="2" height="1" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l10 0-5 8z" transform="translate(237 762.5)" fill="#BDB7AC"/>
+<rect class="question" x="72" y="770.5" width="340" height="70" rx="12" fill="#FFFFFF" stroke="#E3DED5" stroke-width="1"/>
+<text class="question" x="242" y="795" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">Les changements concernent-ils</tspan></text>
+<text class="question" x="242" y="816" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="700">principalement</tspan><tspan font-weight="500"> les tests ?</tspan></text>
+<rect class="line" x="241" y="840.5" width="2" height="9" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="412" y="804.5" width="28" height="2" rx="0" fill="#BDB7AC"/>
+<rect class="tag yes" x="440" y="796" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="459" y="805.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
+<rect class="line" x="478" y="804.5" width="28" height="2" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l8 5-8 5z" transform="translate(506 800.5)" fill="#BDB7AC"/>
+<rect class="result test" x="514" y="787.5" width="73" height="36" rx="18" fill="#DDF2F1" stroke="#0E6A6833" stroke-width="1"/>
+<text class="result test" x="550.5" y="805.5" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#0E6A68"><tspan font-weight="600">test</tspan></text>
+<rect class="line" x="241" y="849.5" width="2" height="8" rx="0" fill="#BDB7AC"/>
+<rect class="tag no" x="221.5" y="857.5" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="242" y="867" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="line" x="241" y="876.5" width="2" height="8" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="241" y="884.5" width="2" height="1" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l10 0-5 8z" transform="translate(237 885.5)" fill="#BDB7AC"/>
+<rect class="question" x="72" y="893.5" width="340" height="70" rx="12" fill="#FFFFFF" stroke="#E3DED5" stroke-width="1"/>
+<text class="question" x="242" y="918" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">Les changements concernent-ils</tspan></text>
+<text class="question" x="242" y="939" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="700">principalement</tspan><tspan font-weight="500"> la documentation ?</tspan></text>
+<rect class="line" x="241" y="963.5" width="2" height="9" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="412" y="927.5" width="28" height="2" rx="0" fill="#BDB7AC"/>
+<rect class="tag yes" x="440" y="919" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="459" y="928.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
+<rect class="line" x="478" y="927.5" width="28" height="2" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l8 5-8 5z" transform="translate(506 923.5)" fill="#BDB7AC"/>
+<rect class="result docs" x="514" y="910.5" width="73" height="36" rx="18" fill="#EEE8FD" stroke="#5B3FC433" stroke-width="1"/>
+<text class="result docs" x="550.5" y="928.5" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#5B3FC4"><tspan font-weight="600">docs</tspan></text>
+<rect class="line" x="241" y="972.5" width="2" height="8" rx="0" fill="#BDB7AC"/>
+<rect class="tag no" x="221.5" y="980.5" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="242" y="990" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="line" x="241" y="999.5" width="2" height="8" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="241" y="1007.5" width="2" height="1" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l10 0-5 8z" transform="translate(237 1008.5)" fill="#BDB7AC"/>
+<rect class="question" x="72" y="1016.5" width="340" height="70" rx="12" fill="#FFFFFF" stroke="#E3DED5" stroke-width="1"/>
+<text class="question" x="242" y="1041" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">Les changements concernent-ils</tspan></text>
+<text class="question" x="242" y="1062" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="700">uniquement</tspan><tspan font-weight="500"> les dépendances ?</tspan></text>
+<rect class="line" x="241" y="1086.5" width="2" height="9" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="412" y="1050.5" width="28" height="2" rx="0" fill="#BDB7AC"/>
+<rect class="tag yes" x="440" y="1042" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="459" y="1051.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
+<rect class="line" x="478" y="1050.5" width="28" height="2" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="241" y="1095.5" width="2" height="8" rx="0" fill="#BDB7AC"/>
+<rect class="tag no" x="221.5" y="1103.5" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="242" y="1113" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="line" x="241" y="1122.5" width="2" height="8" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="241" y="1130.5" width="2" height="1" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l10 0-5 8z" transform="translate(237 1131.5)" fill="#BDB7AC"/>
+<rect class="question" x="72" y="1139.5" width="340" height="70" rx="12" fill="#FFFFFF" stroke="#E3DED5" stroke-width="1"/>
+<text class="question" x="242" y="1164" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">Les changements concernent-ils</tspan></text>
+<text class="question" x="242" y="1185" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="700">principalement</tspan><tspan font-weight="500"> la chaîne de build ?</tspan></text>
+<rect class="line" x="241" y="1209.5" width="2" height="9" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="412" y="1173.5" width="28" height="2" rx="0" fill="#BDB7AC"/>
+<rect class="tag yes" x="440" y="1165" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="459" y="1174.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
+<rect class="line" x="478" y="1173.5" width="28" height="2" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="506" y="1050.5" width="2" height="125" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="508" y="1112" width="20" height="2" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l8 5-8 5z" transform="translate(528 1108)" fill="#BDB7AC"/>
+<rect class="result build" x="536" y="1095" width="82" height="36" rx="18" fill="#EFE8DE" stroke="#6B4E2E33" stroke-width="1"/>
+<text class="result build" x="577" y="1113" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#6B4E2E"><tspan font-weight="600">build</tspan></text>
+<rect class="line" x="241" y="1218.5" width="2" height="8" rx="0" fill="#BDB7AC"/>
+<rect class="tag no" x="221.5" y="1226.5" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="242" y="1236" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="line" x="241" y="1245.5" width="2" height="8" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="241" y="1253.5" width="2" height="1" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l10 0-5 8z" transform="translate(237 1254.5)" fill="#BDB7AC"/>
+<rect class="question" x="72" y="1262.5" width="340" height="70" rx="12" fill="#FFFFFF" stroke="#E3DED5" stroke-width="1"/>
+<text class="question" x="242" y="1287" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">Les changements concernent-ils</tspan></text>
+<text class="question" x="242" y="1308" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="700">uniquement</tspan><tspan font-weight="500"> les workflows de CI ?</tspan></text>
+<rect class="line" x="241" y="1332.5" width="2" height="9" rx="0" fill="#BDB7AC"/>
+<rect class="line" x="412" y="1296.5" width="28" height="2" rx="0" fill="#BDB7AC"/>
+<rect class="tag yes" x="440" y="1288" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="459" y="1297.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
+<rect class="line" x="478" y="1296.5" width="28" height="2" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l8 5-8 5z" transform="translate(506 1292.5)" fill="#BDB7AC"/>
+<rect class="result ci" x="514" y="1279.5" width="55" height="36" rx="18" fill="#DFEEFD" stroke="#0A5BAE33" stroke-width="1"/>
+<text class="result ci" x="541.5" y="1297.5" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#0A5BAE"><tspan font-weight="600">ci</tspan></text>
+<rect class="line" x="241" y="1341.5" width="2" height="8" rx="0" fill="#BDB7AC"/>
+<rect class="tag no" x="221.5" y="1349.5" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="242" y="1359" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="line" x="241" y="1368.5" width="2" height="9" rx="0" fill="#BDB7AC"/>
+<path class="arrow" d="M0 0l10 0-5 8z" transform="translate(237 1377.5)" fill="#BDB7AC"/>
+<rect class="result chore" x="201" y="1385.5" width="82" height="36" rx="18" fill="#ECEBE8" stroke="#4B4A4633" stroke-width="1"/>
+<text class="result chore" x="242" y="1403.5" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#4B4A46"><tspan font-weight="600">chore</tspan></text>
+</svg>
