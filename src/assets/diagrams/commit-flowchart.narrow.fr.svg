@@ -38,65 +38,65 @@
 <text class="question" x="195" y="1693.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="500">Les changements concernent-ils</tspan></text>
 <text class="question" x="195" y="1714.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#2B2A27"><tspan font-weight="700">uniquement</tspan><tspan font-weight="500"> les workflows de CI ?</tspan></text>
 <rect class="start" x="32" y="16" width="263" height="42" rx="21" fill="#2B2A27"/>
-<text class="start" x="163.5" y="37" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#FFFFFF"><tspan font-weight="600">Some code has been changed</tspan></text>
-<rect class="tag no" x="38" y="442" width="34" height="19" rx="9.5" fill="#F4E6E2"/>
-<text class="tag no" x="55" y="451.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">No</tspan></text>
-<rect class="tag yes" x="90" y="240.5" width="39" height="19" rx="9.5" fill="#E3F1E8"/>
-<text class="tag yes" x="109.5" y="250" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Yes</tspan></text>
-<rect class="tag yes" x="177" y="324.5" width="39" height="19" rx="9.5" fill="#E3F1E8"/>
-<text class="tag yes" x="196.5" y="334" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Yes</tspan></text>
+<text class="start" x="163.5" y="37" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#FFFFFF"><tspan font-weight="600">Du code a été modifié</tspan></text>
+<rect class="tag no" x="34.5" y="442" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="55" y="451.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="tag yes" x="90.5" y="240.5" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="109.5" y="250" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
+<rect class="tag yes" x="177.5" y="324.5" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="196.5" y="334" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
 <rect class="result feat" x="232" y="316" width="73" height="36" rx="18" fill="#DCF2E3" stroke="#13693A33" stroke-width="1"/>
 <text class="result feat" x="268.5" y="334" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#13693A"><tspan font-weight="600">feat</tspan></text>
-<rect class="tag no" x="177" y="368.5" width="34" height="19" rx="9.5" fill="#F4E6E2"/>
-<text class="tag no" x="194" y="378" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">No</tspan></text>
+<rect class="tag no" x="173.5" y="368.5" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="194" y="378" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
 <rect class="result fix" x="227" y="360" width="64" height="36" rx="18" fill="#FBE0DC" stroke="#B4231833" stroke-width="1"/>
 <text class="result fix" x="259" y="378" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#B42318"><tspan font-weight="600">fix</tspan></text>
-<rect class="tag no" x="38" y="607" width="34" height="19" rx="9.5" fill="#F4E6E2"/>
-<text class="tag no" x="55" y="616.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">No</tspan></text>
-<rect class="tag yes" x="90" y="571.5" width="39" height="19" rx="9.5" fill="#E3F1E8"/>
-<text class="tag yes" x="109.5" y="581" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Yes</tspan></text>
+<rect class="tag no" x="34.5" y="607" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="55" y="616.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="tag yes" x="90.5" y="571.5" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="109.5" y="581" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
 <rect class="result style" x="145" y="563" width="82" height="36" rx="18" fill="#FBE3EE" stroke="#A3245F33" stroke-width="1"/>
 <text class="result style" x="186" y="581" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#A3245F"><tspan font-weight="600">style</tspan></text>
-<rect class="tag no" x="38" y="968" width="34" height="19" rx="9.5" fill="#F4E6E2"/>
-<text class="tag no" x="55" y="977.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">No</tspan></text>
-<rect class="tag yes" x="90" y="774.5" width="39" height="19" rx="9.5" fill="#E3F1E8"/>
-<text class="tag yes" x="109.5" y="784" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Yes</tspan></text>
-<rect class="tag yes" x="177" y="858.5" width="39" height="19" rx="9.5" fill="#E3F1E8"/>
-<text class="tag yes" x="196.5" y="868" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Yes</tspan></text>
+<rect class="tag no" x="34.5" y="968" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="55" y="977.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="tag yes" x="90.5" y="774.5" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="109.5" y="784" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
+<rect class="tag yes" x="177.5" y="858.5" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="196.5" y="868" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
 <rect class="result perf" x="232" y="850" width="73" height="36" rx="18" fill="#FFEFD3" stroke="#9A580033" stroke-width="1"/>
 <text class="result perf" x="268.5" y="868" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#9A5800"><tspan font-weight="600">perf</tspan></text>
-<rect class="tag no" x="177" y="902.5" width="34" height="19" rx="9.5" fill="#F4E6E2"/>
-<text class="tag no" x="194" y="912" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">No</tspan></text>
+<rect class="tag no" x="173.5" y="902.5" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="194" y="912" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
 <rect class="result refactor" x="227" y="894" width="109" height="36" rx="18" fill="#E4E7FB" stroke="#3A47A533" stroke-width="1"/>
 <text class="result refactor" x="281.5" y="912" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#3A47A5"><tspan font-weight="600">refactor</tspan></text>
-<rect class="tag no" x="38" y="1133" width="34" height="19" rx="9.5" fill="#F4E6E2"/>
-<text class="tag no" x="55" y="1142.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">No</tspan></text>
-<rect class="tag yes" x="90" y="1097.5" width="39" height="19" rx="9.5" fill="#E3F1E8"/>
-<text class="tag yes" x="109.5" y="1107" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Yes</tspan></text>
+<rect class="tag no" x="34.5" y="1133" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="55" y="1142.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="tag yes" x="90.5" y="1097.5" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="109.5" y="1107" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
 <rect class="result test" x="145" y="1089" width="73" height="36" rx="18" fill="#DDF2F1" stroke="#0E6A6833" stroke-width="1"/>
 <text class="result test" x="181.5" y="1107" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#0E6A68"><tspan font-weight="600">test</tspan></text>
-<rect class="tag no" x="38" y="1298" width="34" height="19" rx="9.5" fill="#F4E6E2"/>
-<text class="tag no" x="55" y="1307.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">No</tspan></text>
-<rect class="tag yes" x="90" y="1262.5" width="39" height="19" rx="9.5" fill="#E3F1E8"/>
-<text class="tag yes" x="109.5" y="1272" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Yes</tspan></text>
+<rect class="tag no" x="34.5" y="1298" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="55" y="1307.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="tag yes" x="90.5" y="1262.5" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="109.5" y="1272" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
 <rect class="result docs" x="145" y="1254" width="73" height="36" rx="18" fill="#EEE8FD" stroke="#5B3FC433" stroke-width="1"/>
 <text class="result docs" x="181.5" y="1272" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#5B3FC4"><tspan font-weight="600">docs</tspan></text>
-<rect class="tag no" x="38" y="1463" width="34" height="19" rx="9.5" fill="#F4E6E2"/>
-<text class="tag no" x="55" y="1472.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">No</tspan></text>
-<rect class="tag yes" x="90" y="1427.5" width="39" height="19" rx="9.5" fill="#E3F1E8"/>
-<text class="tag yes" x="109.5" y="1437" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Yes</tspan></text>
+<rect class="tag no" x="34.5" y="1463" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="55" y="1472.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="tag yes" x="90.5" y="1427.5" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="109.5" y="1437" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
 <rect class="result build" x="145" y="1419" width="82" height="36" rx="18" fill="#EFE8DE" stroke="#6B4E2E33" stroke-width="1"/>
 <text class="result build" x="186" y="1437" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#6B4E2E"><tspan font-weight="600">build</tspan></text>
-<rect class="tag no" x="38" y="1628" width="34" height="19" rx="9.5" fill="#F4E6E2"/>
-<text class="tag no" x="55" y="1637.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">No</tspan></text>
-<rect class="tag yes" x="90" y="1592.5" width="39" height="19" rx="9.5" fill="#E3F1E8"/>
-<text class="tag yes" x="109.5" y="1602" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Yes</tspan></text>
+<rect class="tag no" x="34.5" y="1628" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="55" y="1637.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="tag yes" x="90.5" y="1592.5" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="109.5" y="1602" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
 <rect class="result build" x="145" y="1584" width="82" height="36" rx="18" fill="#EFE8DE" stroke="#6B4E2E33" stroke-width="1"/>
 <text class="result build" x="186" y="1602" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#6B4E2E"><tspan font-weight="600">build</tspan></text>
-<rect class="tag no" x="38" y="1793" width="34" height="19" rx="9.5" fill="#F4E6E2"/>
-<text class="tag no" x="55" y="1802.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">No</tspan></text>
-<rect class="tag yes" x="90" y="1757.5" width="39" height="19" rx="9.5" fill="#E3F1E8"/>
-<text class="tag yes" x="109.5" y="1767" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Yes</tspan></text>
+<rect class="tag no" x="34.5" y="1793" width="41" height="19" rx="9.5" fill="#F4E6E2"/>
+<text class="tag no" x="55" y="1802.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#9A3B2A"><tspan font-weight="600">Non</tspan></text>
+<rect class="tag yes" x="90.5" y="1757.5" width="38" height="19" rx="9.5" fill="#E3F1E8"/>
+<text class="tag yes" x="109.5" y="1767" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#1E6B41"><tspan font-weight="600">Oui</tspan></text>
 <rect class="result ci" x="145" y="1749" width="55" height="36" rx="18" fill="#DFEEFD" stroke="#0A5BAE33" stroke-width="1"/>
 <text class="result ci" x="172.5" y="1767" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#0A5BAE"><tspan font-weight="600">ci</tspan></text>
 <rect class="result chore" x="32" y="1834" width="82" height="36" rx="18" fill="#ECEBE8" stroke="#4B4A4633" stroke-width="1"/>
