@@ -37,9 +37,26 @@ export function getLocaleStaticPaths() {
   return [{ params: { lang: undefined } }, { params: { lang: "fr" as const } }];
 }
 
-/** Returns a long-style date formatter for the given locale */
-export function getDateFormatter(lang: Locale): Intl.DateTimeFormat {
-  return new Intl.DateTimeFormat(lang, { dateStyle: "long" });
+export interface DateFormatter {
+  format(date: Date): string;
+}
+
+/** Returns a date formatter for the given locale (long style by default).
+ *  French writes the first day of the month as an ordinal ("1er mars"),
+ *  which Intl does not produce, so the day part is patched. */
+export function getDateFormatter(
+  lang: Locale,
+  dateStyle: "long" | "medium" = "long",
+): DateFormatter {
+  const fmt = new Intl.DateTimeFormat(lang, { dateStyle });
+  if (lang !== "fr") return fmt;
+  return {
+    format: (date) =>
+      fmt
+        .formatToParts(date)
+        .map((p) => (p.type === "day" && p.value === "1" ? "1er" : p.value))
+        .join(""),
+  };
 }
 
 /** Returns true if all events are in the future, or if there are no events */

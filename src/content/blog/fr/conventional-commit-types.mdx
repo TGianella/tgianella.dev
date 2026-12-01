@@ -1,0 +1,73 @@
+---
+title: "Un Arbre de décision pour les Conventional Commits"
+description: "Il peut parfois être difficile de choisir avec rigueur le bon type de commit, je vous propose donc une méthode pour résoudre ce problème."
+tags: ["Git", "Conventional Commits"]
+pubDate: 2026-12-01
+thumbnail: "../../../assets/posts/thumbnails/conventional-commit-types.webp"
+---
+
+import CommitFlowchart from "../../../components/CommitFlowchart.astro";
+
+[↓ Aller à l'arbre de décision](#arbre-de-décision)
+
+## Les Conventional Commits, c'est quoi ?
+
+Les [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) sont une convention très pratique grâce à laquelle il est possible de formater les noms de commits git de manière à ce que les humains comme les machines puissent rapidement comprendre l'intention des changements de code. Il y a de fortes chances que vous utilisiez déjà ce standard sur vos projets persos ou dans le cadre professionnel. L'élément le plus important des Conventional Commits est la **classification en types** qui est proposée, et notamment le fait que les types sont mutuellement exclusifs : un commit ne peut être que d'un seul type. Par ailleurs, cela incite par nature à produire des commits plus petits et qui ne font qu'une seule chose à la fois, ce qui est une très bonne pratique.
+
+Même si je trouve que le CC (Conventional Commits) est une convention géniale, elle vient avec son lot de frustrations au quotidien car je constate que beaucoup de personnes la suivent sans réellement comprendre son sens et se contentent d'attribuer n'importe quel type à leur commit. Cela m'irrite particulièrement parce que des commits mal étiquetés annulent complètement le bénéfice qu'on peut tirer de cette convention.
+
+Au cours de ma courte carrière, j'ai déjà été confronté à nombre de massacreur·euses de commits en série. Voici une courte typologie des profils :
+
+- Celleux pour qui tout est un `feat` : "On ajoute du code et il y a une user story attachée, ça doit donc être une feature !"
+- Celleux pour qui tout est un `chore` : "J'ai la flemme de réfléchir aux changements que je propose donc j'ai qu'à dire que c'est un `chore` !"
+- Celleux qui confondent les types en permanence : "On a changé une fonctionnalité pré-existante donc ça doit être un `refactor` !" / "Je répare des tests cassés donc ça doit être un `fix` !"
+
+Au vu de ces erreurs récurrentes, je me suis rendu compte que la solution ne pouvait pas être de les corriger une par une mais plutôt d'envisager le problème sous un angle systémique. En conséquence, j'ai réalisé un arbre de décision que je pourrai utiliser comme source de vérité à l'avenir.
+
+## Arbre de décision
+
+<CommitFlowchart lang="fr" />
+
+## Quelques conséquences intéressantes
+
+Je me suis lancé dans la conception de cet arbre de décision par frustration, mais aussi parce que j'avais une intuition : choisir le bon type de commit n'a pas à être un processus complexe et peut en réalité être réduit à une suite de questions triviales. Il s'avère au passage que ce travail soulève quelques aspects intéressants de la philosophie derrière le CC.
+
+### Un processus déterministe
+
+La première leçon pour moi est qu'il est en effet possible de modéliser la sélection du type de commit avec un arbre de décision. Le bénéfice de cette approche est qu'au lieu d'être confronté à un choix entre une dizaine de types possibles dont il faut évaluer la pertinence, il suffit de répondre à des questions fermées. Cela valide l'idée que la plupart du temps, choisir le type de commit n'est pas compliqué et qu'il n'y a pas vraiment de raison de se tromper.
+
+### Le sens des Conventional Commits
+
+Ce qui m'a ensuite le plus intéressé est qu'en construisant cet arbre de décision, j'ai dû écrire explicitement les questions qui sous-tendent le processus de sélection du type.
+
+La première d'entre elles est celle de la **perceptibilité pour les utilisateurs**. Ce point est crucial car il met en évidence que si la différence entre `feat` et `fix` est réelle, un principe plus fort les réunit : ces deux types ont un impact sur le produit pour les utilisateur·ices finaux·ales et cela a de nombreuses conséquences. Une objection commune est qu'il n'est pas toujours parfaitement clair que des changements de code soient perceptibles pour les utilisateur·ices donc il n'est pas si simple de décider du type de commit à appliquer. À cela je répondrais à l'inverse que si la réponse à cette question n'est pas claire pour vous, vous avez un beaucoup plus gros problème que de savoir comment classer vos commits ! Ça veut dire que vous ne comprenez pas vraiment ce qu'est votre produit et comment vos changements l'affectent. On voit ainsi que le CC bien compris promeut de manière passive une réelle connaissance de son projet et de son produit, ce qui est extrêmement précieux.
+
+La deuxième question est de déterminer si le code source a changé. Cela est particulièrement important (et plus simple à déterminer) car s'il est possible d'affirmer que le code source n'a pas été modifié, de nombreuses précautions peuvent être abandonnées car il est établi que l'application n'a pas changé.
+
+(En même temps, soyez toujours vigilant·es envers tous les commits. Comme tout un chacun, j'ai vu de nombreuses applications cassées par un simple changement de build donc il n'est pas possible de déduire de l'absence de modifications du code source que toute revue fonctionnelle est inutile.)
+
+### Les Conventional Commits sont un contrat
+
+C'est ce que j'adore avec les CC. En fonction de comment l'auteur·ice a étiqueté son commit, en tant que reviewer·euse, coéquipier·e, product owner, partie prenante ou même utilisateur·ice, il est possible de savoir à quoi s'attendre. Sans avoir lu une seule ligne des changements, on peut savoir quel genre de changement a été fait. Cela peut paraître basique, mais c'est le réel superpouvoir des CC.
+
+Cela engendre tellement de bénéfices en aval pour les différents processus et leur automatisation. À partir du type de CC, il est possible d'inférer qui devrait relire le commit, qui devrait le tester, si des applications de preview devraient être déployées ou non, etc. Et encore une fois, il est bien sûr possible de savoir tout cela en lisant et comprenant les changements apportés au code, mais la magie du CC est qu'il permet de faire tout cela en ne lisant qu'un seul mot.
+
+Il y a une bizarrerie de l'arbre de décision qui illustre bien ce point : un type trivial comme `style` se trouve très haut dans la hiérarchie. Intuitivement, je l'aurais placé plus bas avec les autres types mineurs (`test`, `docs`, `build`, etc.) mais je me suis rendu compte que c'était en toute rigueur impossible. Une modification de style peut être appliquée à du code source, ce qui oblige à la placer dans la zone "changement du code source", ce qui signifie qu'il faudrait effectuer les mêmes tests et revues que pour un `refactor` par exemple. Cela incite à être plus rigoureux : même si l'auteur·ice du commit communique que les changements de code ne concernent que le style, l'intérêt de travailler en équipe est d'être capable de remettre cela en question afin d'être bien certain que les modifications de style n'ont pas entraîné un changement fonctionnel. Et j'imagine que cette histoire sera familière pour beaucoup : un commit `style` d'apparence innocente et pas relu en profondeur qui finit par causer une régression passée sous les radars...
+
+### Ce n'est pas parole d'évangile
+
+Le but de cet arbre de décision est d'aider les gens à choisir le bon type de commit afin d'augmenter la fiabilité du nommage, ce qui permet de facilement mettre en place des processus automatisés basés sur ce nommage. Il ne s'agit pas de décrire parfaitement une fois pour toutes chaque type de commit existant. Pour des raisons historiques, j'ai suivi le [guide de contribution d'Angular](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#-commit-message-guidelines) pour choisir les types de commit, mais si vous pensez que des modifications de dépendances méritent leur propre type `deps` qui n'est pas dans l'arbre de décision, ce n'est pas un problème pour moi, ce n'est pas ma guerre !
+
+Un dernier aspect intéressant de cet arbre de décision, qui, lui, **est** ma guerre, est d'avoir mis `chore` tout en bas de l'arbre ! `chore` est un type utile pour des commits de maintenance qui n'ont pas d'objectif spécifique, ce qui existe toujours dans les projets, mais sur le papier, si vous ne créez que des commits de petite taille avec un angle clair, ce type devrait être utilisé très rarement. Cela fait sens aussi parce que ce type agit un peu comme un joker, ce qui ne permet d'inférer quasiment rien sur ce que fait le commit, donc les gains d'automatisation sont minimaux. Pour moi il s'agit d'une échappatoire, ce qui est reflété par le fait que pour finir avec ce type dans l'arbre de décision, il faut avoir répondu non à toutes les questions.
+
+## Et l'IA dans tout ça ?
+
+Très brièvement, je pense que l'on peut voir la chose de deux manières. D'un côté, les agents IA sont aisément capables de lire, interpréter et comprendre des changements de code dans un commit, ce qui réduit la nécessité de CC fortement typés. D'un autre côté, comme souvent avec l'IA générative, si on est capable d'affirmer que tous les commits sont bien typés, les agents peuvent se passer de lire le contenu des commits, ce qui peut résulter en des économies conséquentes de tokens (ce qui est la métrique la plus importante de loin aujourd'hui).
+
+Quant à la manière dont les agents typent les commits qu'ils écrivent, jusqu'ici j'ai l'impression qu'ils tendent à être plus rigoureux que les auteur·ices humain·es, avec bien sûr quelques erreurs çà et là, donc il est possible de s'appuyer sur eux avec un peu de supervision.
+
+## Conclusion : beaucoup de bruit pour pas grand-chose ?
+
+Avant tout, j'ai créé cet arbre de décision pour m'éclaircir les idées au sujet des Conventional Commits et dans l'idée que ce serait un visuel utile à partager car je pense que nombre de développeur·euses ne comprennent pas réellement la logique de la typologie des CC. N'hésitez pas à réutiliser cet arbre de décision et à le partager avec votre équipe si vous pensez que ça serait utile !
+
+Au total, j'ai écrit un article de plus de mille mots pour accompagner l'arbre de décision sur un sujet de faible importance pour beaucoup de gens. Cependant, si vous êtes encore en train de lire cet article (bravo !), j'espère que je vous ai convaincu·es que ce sujet est plus intéressant qu'il n'y paraît. Je pense réellement que même si les CC sont un engrenage très mineur dans la chaîne de production logicielle, ils peuvent en réalité être vus comme une des clés de voûte du processus de delivery.

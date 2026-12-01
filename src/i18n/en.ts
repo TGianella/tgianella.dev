@@ -102,6 +102,14 @@ const en = {
     photos: (count: number) => `${count} photo${count !== 1 ? "s" : ""}`,
     backToList: "← Back to Gallery",
   },
+  commitFlowchart: {
+    title: "Which commit type should I use?",
+    subtitle: "A decision guide for Conventional Commits",
+    copy: "Copy image",
+    copied: "Copied!",
+    copyFailed: "Copy failed",
+    download: "Download image",
+  },
   seo: {
     siteName: "Théo Gianella",
     description:
