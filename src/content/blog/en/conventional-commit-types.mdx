@@ -1,9 +1,9 @@
 ---
 title: "Conventional Commit Types: A Flowchart"
-description: "A decision flowchart for picking the right Conventional Commits type."
+description: "It can sometimes be difficult to pick the right type of commit, here is some help to solve this common problem!"
 tags: ["Git", "Conventional Commits"]
-pubDate: 2026-10-06
-draft: true
+pubDate: 2026-12-01
+thumbnail: "../../../assets/posts/thumbnails/conventional-commit-types.webp"
 ---
 
 import CommitFlowchart from "../../../components/CommitFlowchart.astro";
@@ -12,45 +12,62 @@ import CommitFlowchart from "../../../components/CommitFlowchart.astro";
 
 ## What Are Conventional Commits
 
-Conventional commits is a very handy standard to label commits in a way that enables human and machines altogether to quickly understand the intent behind changes in code. Truth is, changes are very high that you are already using this standard or at least have seen it being used in a project. The main feature of conventional commits is the type classification, and its strength comes from the fact that types are mutually exclusive: a commit has to fall into one box only — which in itself encourages smaller more intent-focused commits so it's great!
+[Conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) is a very handy standard to label commits in a way that enables humans and machines alike to quickly understand the intent behind changes in code. Truth is, chances are very high that you are already using this standard or at least have seen it being used in a project. The main feature of conventional commits is the **type classification**, and its strength comes from the fact that types are mutually exclusive: a commit has to fall into one box only — which in itself encourages smaller, more intent-focused commits so it's great!
 
-While I find CC to be such a great standard, it comes with a lot of frustration in my daily work because I feel like many people follow it without really understanding its meaning and just slap any old type on their commit and call it a day. This is especially annoying because mislabeled commits totally defeat the purpose of the convention and negates all the downstream benefits.
+While I find CC to be such a great standard, it comes with a lot of frustration in my daily work because I feel like many people follow it without really understanding its meaning and just slap any old type on their commit and call it a day. This is especially annoying because mislabeled commits totally defeat the purpose of the convention and negate all the downstream benefits.
 
-During my short career, I have already seen plenty of serial mislabelers, here is a quick typology: - People who label everything `feat`: "We add code and there is an attached user story, so it must be a feature!" - People who label everything `chore`: "I didn't want to bother thinking about what I made so I'll just call it a chore!" - People who keep mixing labels: "We changed an existing feature so this must be a refactor! / I'm fixing some broken tests so it must be a fix!"
+During my short career, I have already seen plenty of serial mislabelers. Here is a quick typology:
 
-Because it is tiring to keep repeating the same things, I decided to create a flowchart that I can just refer to in the future.
+- People who label everything `feat`: "We add code and there is an attached user story, so it must be a feature!"
+- People who label everything `chore`: "I didn't want to bother thinking about what I made so I'll just call it a `chore`!"
+- People who keep mixing labels: "We changed an existing feature so this must be a `refactor`!" / "I'm fixing some broken tests so it must be a `fix`!"
+
+Faced with recurring mistakes, I realized that the solution could not be to point them out one by one but instead to think systematically about the issue. Hence, I created a flowchart which I can use as a single source of truth in the future.
 
 ## The Flowchart
 
 <CommitFlowchart lang="en" />
 
-## Interesting aspects
+## A few interesting consequences
 
 I started building this flowchart out of frustration and one intuition: choosing the right type for your commit cannot be that difficult and can in fact be done only by answering trivial questions. As it turns out, this raises a few interesting points about the philosophy of CC.
 
 ### A deterministic workflow
 
-The first learning for me is that it is indeed possible to modelize the type selection process with a simple flowchart. The benefit of this is that instead of being faced with a choice between a dozen possible types and having to weigh whether each one is appropriate, you only have to answer yes/no questions. It validates that no, choosing your commit type is not complex (most of the time) and there should not be much room for uncertainty.
+The first learning for me is that it is indeed possible to model the type selection process with a simple flowchart. The benefit of this is that instead of being faced with a choice between a dozen possible types and having to weigh whether each one is appropriate, you only have to answer yes/no questions. It validates that no, choosing your commit type is not complex (most of the time) and there should not be much room for uncertainty.
 
 ### The meaning of Conventional Commits
 
-What I found especially interesting is that building this flowchart forced me to explicitely write down the real questions that underpin the selection process. The first one is user perceivability. This is really important because it shows that the difference between feat and fix matters but that there is a more important principle binding them together: they impact the product for end users so many things can follow from that. A common objection is that it is not that clear of a question whether changes are perceivable to end users so we fall back into uncertainty. I'd flip that objection around and say that if you don't have a clear answer to that question, you have a much bigger problem on your hands than knowing what type is your commit! It means that you do not really understand what is your product and how your changes impact it. In this way, CC also promotes knowledge of your project and your work which is very precious
+What I found especially interesting is that building this flowchart forced me to explicitly write down the real questions that underpin the selection process.
 
-The second important question is whether source code was changed. This is especially important (and much easier to determine) because if you can assert that source code was not changed, there is a lot of precautions that you don't have to take because you know that your app didn't change.
+The first one is **user perceivability**. This is really important because it shows that the difference between `feat` and `fix` matters but that there is a more important principle binding them together: they impact the product for end users so many things can follow from that. A common objection is that it is not that clear of a question whether changes are perceivable to end users so we fall back into uncertainty. I'd flip that objection around and say that if you don't have a clear answer to that question, you have a much bigger problem on your hands than knowing what type your commit is! It means that you do not really understand what your product is and how your changes impact it. In this way, CC also promotes knowledge of your project and your work, which is very precious.
 
-### A contract
+The second important question is whether source code was changed. This is especially important (and much easier to determine) because if you can assert that source code was not changed, there are a lot of precautions that you don't have to take because you know that your app didn't change.
 
-What I love with CC is that it is a contract.
+(But also, always be wary of all commits: I've seen many an app break with a simple build change so you cannot equate "no change in source code" with "tests can be skipped".)
 
-Conséquences
+### Conventional Commits is a contract
 
-- Déterministe pour la plupart des cas, il n'y a pas à réfléchir
-- Tous les types ne se valent pas, on va traiter un commit différemment selon son type : review, parties prenantes, changelog. Et tout ça sans avoir rien lu du code, c'est un contrat.
-- Pas juste une catégorisation bête et méchante mais un moyen de comprendre le sens des changements et son produit. Deux zones intéressantes
-  - Product change -> changement du produit visible par les users, se poser la question de ce qu'est son produit
-  - Source code change -> changement du code source donc non-regression obligatoire
-  - Attention en dehors de ces zones il faut aussi tester si nécessaire (un changement de build peut péter l'application)
-- Chore tout en bas, c'est l'option par défaut pour tout ce qu'on a pas attrapé.
-- Quelques limites, c'est une simplification, il peut y avoir des cas plus compliqués bien sûr
+This is what I love about CC. Depending on how the author labels their commit, as a reviewer, team member, product owner, stakeholder, and even user, you broadly know what to expect from this commit. Without having read one line of the changes, you can know what kind of change was made. This might seem very basic to you, but it is the true superpower of CC.
 
-Conclusion : ça révèle le sens profond du CC et des bénéfices qu'on peut en tirer + intérêt pour les devs de comprendre son produit.
+This unlocks so many downstream benefits related to process and automation. From the type of CC, you can infer who should review the commit, who should test it, whether preview apps should be deployed or not, etc. And once again, all of this is of course doable by reading and understanding the changes, but the magic is that CC allows you to do all this only by reading one word.
+
+There's one quirk you might have noticed in the flowchart that illustrates this point: a mundane type like `style` sits very high in the hierarchy. Intuitively, I would have put it lower with all the less important types (`test`, `docs`, `build`, etc.) but I realized I could not if I wanted the flowchart to be rigorous. A style change could be made over source code, so it falls into the "source code change" area, which means that you should run the same tests and review as for a `refactor`. This is a question of trust: even though the commit author communicates that the code has only changed in style, the whole point of working as a team is to challenge this with a review to make sure the changes in style didn't incur a functional change. I guess this is a familiar story for many: a low-profile `style` commit not thoroughly reviewed because "it is just a style change" that ends up causing a regression...
+
+### It's not the Holy Bible
+
+The goal of this flowchart is to guide people into choosing the right commit type in order to improve reliability of commit labeling so that teams can safely build process automation on top of that. It does not aim to perfectly describe once and for all every possible type of commit on Earth. For historical reasons, I followed the [Angular contributing guide](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#-commit-message-guidelines) to pick the commit types, but if you think that dependencies-related changes can have their own `deps` type, it's fine by me, and it's not the hill I will die on.
+
+One last interesting point about the flowchart that **is** the hill I will die on is having put the `chore` type at the bottom! `chore` is a useful type for maintenance commits without one specific point, but on paper, if you only author small and focused commits, you should very rarely use it. This also makes sense because this is a kind of joker type where you almost cannot infer anything about what the commit does, so the process automation gains are very minimal. I like to think of it as an escape hatch and it is reflected by the fact that to end up there in the flowchart, you must have answered no to all other questions.
+
+## Obligatory AI section
+
+Very quickly, I think the issue is two-sided. On the one hand, AI agents are easily able to read, parse and understand the code changes in a commit, so that weakens the necessity for strongly-typed CC. On the other hand, as often with AI, if you are able to state that your commits are well-typed, your agents can skip reading commit contents, which can amount to large token savings (so basically the one metric everybody is rightfully obsessed with at the moment).
+
+As for how agents type the commits they author, so far I noticed that they tend to be much more rigorous than human authors, but of course with the odd mistake here and there, so you can rely on them with minimal supervision.
+
+## Much ado about nothing
+
+First and foremost, I created the flowchart to help me think clearly about Conventional Commits and with the idea that it could be useful to share because I think that many developers do not really understand the idea behind the typology of Conventional Commits. Feel free to re-use the flowchart and share it with your team if you think it could be helpful!
+
+In the end, this is a 1000+ words article about a topic many deem not worthy of such attention. However I hope that if you are still reading, I succeeded in convincing you that there's more to it than meets the eye. I truly think that even though CC is a very minor cog in the software engineering machine, it can be one of the cornerstones of the delivery process!

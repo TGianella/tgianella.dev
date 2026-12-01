@@ -124,22 +124,25 @@ describe("slugOf", () => {
 // ── getDateFormatter ────────────────────────────────
 
 describe("getDateFormatter", () => {
-  it("returns an Intl.DateTimeFormat instance", () => {
-    const fmt = getDateFormatter("en");
-    assert.ok(fmt instanceof Intl.DateTimeFormat);
-  });
-
-  it("formats with long dateStyle", () => {
-    const fmt = getDateFormatter("en");
-    const options = fmt.resolvedOptions();
-    assert.equal(options.locale, "en");
-  });
-
   it("respects locale", () => {
-    const en = getDateFormatter("en").format(new Date("2025-03-15"));
-    const fr = getDateFormatter("fr").format(new Date("2025-03-15"));
-    // English: "March 15, 2025" — French: "15 mars 2025"
-    assert.ok(en.includes("March"));
-    assert.ok(fr.includes("mars"));
+    const en = getDateFormatter("en").format(new Date("2025-03-15T12:00"));
+    const fr = getDateFormatter("fr").format(new Date("2025-03-15T12:00"));
+    assert.equal(en, "March 15, 2025");
+    assert.equal(fr, "15 mars 2025");
+  });
+
+  it("uses the ordinal 1er for the first day of the month in French", () => {
+    const date = new Date("2025-03-01T12:00");
+    assert.equal(getDateFormatter("fr").format(date), "1er mars 2025");
+    assert.equal(
+      getDateFormatter("fr", "medium").format(date),
+      "1er mars 2025",
+    );
+    assert.equal(getDateFormatter("en").format(date), "March 1, 2025");
+  });
+
+  it("leaves other French days untouched", () => {
+    const date = new Date("2025-03-11T12:00");
+    assert.equal(getDateFormatter("fr").format(date), "11 mars 2025");
   });
 });

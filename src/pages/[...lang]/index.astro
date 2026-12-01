@@ -7,6 +7,7 @@ import {
   getLocalizedPath,
   slugOf,
   isUpcoming,
+  getDateFormatter,
   type Locale,
 } from "../../i18n/utils";
 import { getCollection } from "astro:content";
@@ -45,7 +46,7 @@ const recentPhotos = sortByDate(
   await getCollection("gallery", ({ id }) => id.startsWith(`${lang}/`)),
 ).slice(0, 4);
 
-const dateFormatter = new Intl.DateTimeFormat(lang, { dateStyle: "medium" });
+const dateFormatter = getDateFormatter(lang, "medium");
 ---
 
 <BaseLayout lang={lang} description={t.seo.description} canonicalPath="/">
