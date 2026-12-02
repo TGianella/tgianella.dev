@@ -51,24 +51,31 @@ PYEOF
 
 compress_webp() {
     local src="$1" dst="$2"
-    local lo=20 hi=95 mid size_kb best_q=75
+    local lo hi mid size_kb best_q scale_pct=100 vf
 
-    # Binary-search for the highest quality that stays <= TARGET_MAX_KB
-    while (( lo <= hi )); do
-        mid=$(( (lo + hi) / 2 ))
-        ffmpeg -y -i "$src" -quality "$mid" "$dst" -loglevel error
-        size_kb=$(du -k "$dst" | cut -f1)
-        if (( size_kb <= TARGET_MAX_KB )); then
-            best_q=$mid
-            lo=$(( mid + 1 ))
-        else
-            hi=$(( mid - 1 ))
-        fi
+    # Binary-search for the highest quality that stays <= TARGET_MAX_KB.
+    # If even the lowest quality is too big, downscale by 15% and retry.
+    while true; do
+        vf="scale=iw*${scale_pct}/100:-2"
+        lo=20 hi=95 best_q=""
+        while (( lo <= hi )); do
+            mid=$(( (lo + hi) / 2 ))
+            ffmpeg -y -i "$src" -vf "$vf" -quality "$mid" "$dst" -loglevel error
+            size_kb=$(du -k "$dst" | cut -f1)
+            if (( size_kb <= TARGET_MAX_KB )); then
+                best_q=$mid
+                lo=$(( mid + 1 ))
+            else
+                hi=$(( mid - 1 ))
+            fi
+        done
+        [[ -n "$best_q" ]] && break
+        scale_pct=$(( scale_pct * 85 / 100 ))
     done
 
-    ffmpeg -y -i "$src" -quality "$best_q" "$dst" -loglevel error
+    ffmpeg -y -i "$src" -vf "$vf" -quality "$best_q" "$dst" -loglevel error
     size_kb=$(du -k "$dst" | cut -f1)
-    echo "  compressed → ${dst##*/}  (${size_kb} kB, quality=${best_q})"
+    echo "  compressed → ${dst##*/}  (${size_kb} kB, quality=${best_q}, scale=${scale_pct}%)"
     if (( size_kb < TARGET_MIN_KB )); then
         echo "  warning: file is below ${TARGET_MIN_KB} kB — image may be too small to compress further"
     fi
